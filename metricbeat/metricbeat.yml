@@ -1,0 +1,9 @@
+metricbeat.modules:
+- module: system
+  metricsets: ["cpu", "memory", "network"]
+  period: 10s
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch:9200"]
+  username: elastic
+  password: elasticpassword
